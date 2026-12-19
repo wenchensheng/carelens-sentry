@@ -17,6 +17,8 @@ first version and acquit the second:
 | Input tokens | 7,607 | 2,589 (−66%) |
 | Wall time | 0.96 s | 0.42 s |
 
+📖 **Write-up:** [I Traced My Healthcare Claims Agent with Sentry — the Loop Got Cheaper, Then the Trace Caught a Confidently Wrong Answer](https://dev.to/wenchensheng/i-traced-my-healthcare-claims-agent-with-sentry-the-loop-got-cheaper-then-the-trace-caught-a-35np) — Sentry Agent Tracing Challenge submission (DEV, Dec 2026).
+
 What was wrong with `legacy`, all visible in its trace waterfall:
 
 1. **Context bloat.** Every model call resent the full history including
