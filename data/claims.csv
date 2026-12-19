@@ -1,0 +1,601 @@
+claim_id,patient_ref,provider,payer,service_line,diagnosis,service_date,billed_amount,paid_amount,status
+CLM-100000,PAT-1068,Harborview Pediatrics,Aetna,Imaging,J45.909,2026-08-28,1645.89,1645.89,paid
+CLM-100001,PAT-1065,Cascade Imaging Center,BlueCross,Primary Care,J06.9,2026-10-01,4142.43,4142.43,paid
+CLM-100002,PAT-1076,Lakeside Clinic,UnitedHealthcare,Primary Care,Z00.00,2026-08-26,115.35,115.35,paid
+CLM-100003,PAT-1081,Summit Orthopedics,Cigna,Pediatrics,M54.5,2026-01-21,3229.47,3229.47,paid
+CLM-100004,PAT-1103,Elm Street Family Practice,UnitedHealthcare,Pediatrics,J06.9,2026-07-12,1702.82,1702.82,paid
+CLM-100005,PAT-1192,Riverside General Hospital,MedicareAdv,Cardiology,M54.5,2026-08-16,284.77,284.77,paid
+CLM-100006,PAT-1004,Harborview Pediatrics,MedicareAdv,Pediatrics,E11.9,2026-03-29,3051.15,3051.15,paid
+CLM-100007,PAT-1187,Harborview Pediatrics,BlueCross,Cardiology,Z00.00,2026-01-05,2659.35,2659.35,paid
+CLM-100008,PAT-1174,Northgate Medical Center,BlueCross,Urgent Care,M25.561,2026-11-28,4002.46,4002.46,paid
+CLM-100009,PAT-1087,Summit Orthopedics,BlueCross,Cardiology,M25.561,2026-08-14,1104.25,0.00,denied
+CLM-100010,PAT-1130,Summit Orthopedics,MedicareAdv,Cardiology,I10,2026-07-25,208.12,208.12,paid
+CLM-100011,PAT-1153,Northgate Medical Center,UnitedHealthcare,Cardiology,E11.9,2026-08-31,421.67,421.67,paid
+CLM-100012,PAT-1083,Summit Orthopedics,UnitedHealthcare,Primary Care,I10,2026-02-12,807.37,0.00,denied
+CLM-100013,PAT-1235,Cascade Imaging Center,Aetna,Cardiology,M54.5,2026-02-15,912.83,0.00,denied
+CLM-100014,PAT-1084,Metro Urgent Care,MedicareAdv,Imaging,E11.9,2026-08-10,1679.47,1679.47,paid
+CLM-100015,PAT-1198,Riverside General Hospital,Cigna,Cardiology,E11.9,2026-06-24,1743.13,1743.13,paid
+CLM-100016,PAT-1111,Lakeside Clinic,Aetna,Imaging,M54.5,2026-01-28,1274.28,0.00,denied
+CLM-100017,PAT-1118,Riverside General Hospital,BlueCross,Pediatrics,J45.909,2026-04-22,113.09,113.09,paid
+CLM-100018,PAT-1147,Riverside General Hospital,MedicareAdv,Orthopedics,J06.9,2026-08-14,2146.01,2146.01,paid
+CLM-100019,PAT-1211,Cascade Imaging Center,BlueCross,Urgent Care,E11.9,2026-07-24,2110.82,2110.82,paid
+CLM-100020,PAT-1034,Northgate Medical Center,MedicareAdv,Pediatrics,M54.5,2026-05-24,1694.89,1694.89,paid
+CLM-100021,PAT-1142,Cascade Imaging Center,MedicareAdv,Imaging,I10,2026-08-14,2570.61,2570.61,paid
+CLM-100022,PAT-1230,Riverside General Hospital,BlueCross,Cardiology,M25.561,2026-09-04,3762.63,0.00,pending
+CLM-100023,PAT-1047,Metro Urgent Care,MedicareAdv,Orthopedics,M25.561,2026-05-11,568.41,0.00,denied
+CLM-100024,PAT-1086,Metro Urgent Care,UnitedHealthcare,Primary Care,M54.5,2026-04-12,1168.03,1168.03,paid
+CLM-100025,PAT-1198,Metro Urgent Care,Aetna,Cardiology,Z00.00,2026-06-02,1370.24,0.00,pending
+CLM-100026,PAT-1233,Cascade Imaging Center,Aetna,Orthopedics,Z00.00,2026-11-17,1701.77,1701.77,paid
+CLM-100027,PAT-1176,Riverside General Hospital,UnitedHealthcare,Urgent Care,M25.561,2026-06-27,3573.64,3573.64,paid
+CLM-100028,PAT-1197,Summit Orthopedics,UnitedHealthcare,Primary Care,Z00.00,2026-03-07,1546.99,1546.99,paid
+CLM-100029,PAT-1047,Harborview Pediatrics,MedicareAdv,Urgent Care,E11.9,2026-09-07,1793.52,1793.52,paid
+CLM-100030,PAT-1036,Elm Street Family Practice,Cigna,Orthopedics,Z00.00,2026-08-24,2660.98,0.00,denied
+CLM-100031,PAT-1067,Harborview Pediatrics,Cigna,Pediatrics,J06.9,2026-11-08,2124.27,0.00,denied
+CLM-100032,PAT-1137,Metro Urgent Care,Cigna,Urgent Care,M25.561,2026-06-18,2627.87,0.00,denied
+CLM-100033,PAT-1104,Metro Urgent Care,UnitedHealthcare,Pediatrics,J06.9,2026-08-26,1729.02,1729.02,paid
+CLM-100034,PAT-1181,Cascade Imaging Center,Cigna,Primary Care,J06.9,2026-07-22,3870.03,0.00,denied
+CLM-100035,PAT-1214,Summit Orthopedics,Aetna,Primary Care,M54.5,2026-09-09,999.96,999.96,paid
+CLM-100036,PAT-1160,Metro Urgent Care,MedicareAdv,Primary Care,R07.9,2026-03-12,590.33,590.33,paid
+CLM-100037,PAT-1185,Harborview Pediatrics,Aetna,Imaging,J45.909,2026-01-05,3550.21,3550.21,paid
+CLM-100038,PAT-1011,Lakeside Clinic,UnitedHealthcare,Urgent Care,M54.5,2026-10-02,2603.88,0.00,pending
+CLM-100039,PAT-1009,Riverside General Hospital,Cigna,Urgent Care,R07.9,2026-11-19,3757.42,0.00,denied
+CLM-100040,PAT-1140,Northgate Medical Center,MedicareAdv,Cardiology,R07.9,2026-07-18,731.92,731.92,paid
+CLM-100041,PAT-1113,Cascade Imaging Center,UnitedHealthcare,Urgent Care,M25.561,2026-12-01,871.31,871.31,paid
+CLM-100042,PAT-1078,Cascade Imaging Center,MedicareAdv,Pediatrics,J06.9,2026-05-03,1908.13,0.00,denied
+CLM-100043,PAT-1129,Riverside General Hospital,Aetna,Urgent Care,M25.561,2026-05-10,2293.52,0.00,denied
+CLM-100044,PAT-1070,Cascade Imaging Center,UnitedHealthcare,Orthopedics,J06.9,2026-04-19,2766.94,2766.94,paid
+CLM-100045,PAT-1107,Summit Orthopedics,Cigna,Pediatrics,Z00.00,2026-02-28,3609.20,0.00,denied
+CLM-100046,PAT-1127,Metro Urgent Care,BlueCross,Cardiology,I10,2026-08-24,1772.17,0.00,denied
+CLM-100047,PAT-1047,Harborview Pediatrics,Aetna,Cardiology,J06.9,2026-06-26,1841.35,0.00,denied
+CLM-100048,PAT-1225,Lakeside Clinic,MedicareAdv,Cardiology,Z00.00,2026-06-10,3973.94,0.00,denied
+CLM-100049,PAT-1109,Harborview Pediatrics,Cigna,Primary Care,R07.9,2026-06-28,802.05,802.05,paid
+CLM-100050,PAT-1217,Riverside General Hospital,Aetna,Cardiology,E11.9,2026-01-13,1813.72,0.00,pending
+CLM-100051,PAT-1221,Lakeside Clinic,Aetna,Imaging,M54.5,2026-03-06,839.70,839.70,paid
+CLM-100052,PAT-1104,Riverside General Hospital,BlueCross,Urgent Care,I10,2026-09-24,2541.70,2541.70,paid
+CLM-100053,PAT-1200,Summit Orthopedics,MedicareAdv,Primary Care,M25.561,2026-05-05,727.67,727.67,paid
+CLM-100054,PAT-1137,Riverside General Hospital,BlueCross,Orthopedics,I10,2026-11-15,2706.75,0.00,denied
+CLM-100055,PAT-1017,Lakeside Clinic,BlueCross,Cardiology,Z00.00,2026-11-12,2013.32,2013.32,paid
+CLM-100056,PAT-1138,Harborview Pediatrics,Cigna,Cardiology,J45.909,2026-09-25,3667.89,3667.89,paid
+CLM-100057,PAT-1057,Summit Orthopedics,Aetna,Pediatrics,J45.909,2026-07-20,3348.31,3348.31,paid
+CLM-100058,PAT-1234,Northgate Medical Center,Aetna,Urgent Care,R07.9,2026-08-04,3400.74,3400.74,paid
+CLM-100059,PAT-1018,Northgate Medical Center,Aetna,Urgent Care,M25.561,2026-05-04,714.68,0.00,denied
+CLM-100060,PAT-1075,Riverside General Hospital,BlueCross,Imaging,Z00.00,2026-03-25,2341.50,2341.50,paid
+CLM-100061,PAT-1021,Harborview Pediatrics,BlueCross,Cardiology,I10,2026-05-26,2303.36,2303.36,paid
+CLM-100062,PAT-1218,Summit Orthopedics,MedicareAdv,Urgent Care,E11.9,2026-07-07,1736.98,0.00,pending
+CLM-100063,PAT-1159,Cascade Imaging Center,MedicareAdv,Cardiology,J06.9,2026-03-03,3265.68,3265.68,paid
+CLM-100064,PAT-1200,Elm Street Family Practice,BlueCross,Urgent Care,R07.9,2026-02-06,2776.76,2776.76,paid
+CLM-100065,PAT-1040,Northgate Medical Center,BlueCross,Pediatrics,R07.9,2026-10-17,3103.18,3103.18,paid
+CLM-100066,PAT-1236,Lakeside Clinic,BlueCross,Cardiology,Z00.00,2026-09-24,3064.27,3064.27,paid
+CLM-100067,PAT-1117,Summit Orthopedics,Cigna,Primary Care,E11.9,2026-09-27,345.23,345.23,paid
+CLM-100068,PAT-1162,Elm Street Family Practice,MedicareAdv,Cardiology,J45.909,2026-05-15,2570.77,2570.77,paid
+CLM-100069,PAT-1201,Summit Orthopedics,Aetna,Urgent Care,J06.9,2026-04-25,3492.54,3492.54,paid
+CLM-100070,PAT-1124,Northgate Medical Center,UnitedHealthcare,Orthopedics,I10,2026-10-03,1535.46,1535.46,paid
+CLM-100071,PAT-1168,Elm Street Family Practice,Cigna,Urgent Care,E11.9,2026-07-22,2484.65,2484.65,paid
+CLM-100072,PAT-1204,Riverside General Hospital,Cigna,Cardiology,J45.909,2026-06-27,3886.10,0.00,pending
+CLM-100073,PAT-1208,Lakeside Clinic,BlueCross,Orthopedics,J45.909,2026-01-13,640.37,0.00,pending
+CLM-100074,PAT-1219,Cascade Imaging Center,Aetna,Imaging,R07.9,2026-09-06,3519.66,3519.66,paid
+CLM-100075,PAT-1217,Metro Urgent Care,MedicareAdv,Primary Care,E11.9,2026-04-30,1264.16,0.00,denied
+CLM-100076,PAT-1001,Harborview Pediatrics,Aetna,Pediatrics,E11.9,2026-05-22,3204.37,3204.37,paid
+CLM-100077,PAT-1054,Cascade Imaging Center,Cigna,Pediatrics,R07.9,2026-07-19,1442.37,1442.37,paid
+CLM-100078,PAT-1126,Riverside General Hospital,BlueCross,Orthopedics,M25.561,2026-07-11,3599.09,0.00,pending
+CLM-100079,PAT-1084,Harborview Pediatrics,UnitedHealthcare,Orthopedics,J45.909,2026-04-25,1826.61,1826.61,paid
+CLM-100080,PAT-1136,Northgate Medical Center,UnitedHealthcare,Orthopedics,M25.561,2026-10-30,3577.15,0.00,denied
+CLM-100081,PAT-1082,Metro Urgent Care,Aetna,Orthopedics,M25.561,2026-03-21,1845.60,1845.60,paid
+CLM-100082,PAT-1014,Northgate Medical Center,UnitedHealthcare,Pediatrics,R07.9,2026-11-21,3229.48,3229.48,paid
+CLM-100083,PAT-1148,Metro Urgent Care,Cigna,Primary Care,I10,2026-10-27,3668.20,3668.20,paid
+CLM-100084,PAT-1094,Metro Urgent Care,BlueCross,Imaging,J45.909,2026-05-12,2299.00,0.00,denied
+CLM-100085,PAT-1164,Riverside General Hospital,MedicareAdv,Primary Care,M25.561,2026-03-24,3075.04,0.00,pending
+CLM-100086,PAT-1203,Riverside General Hospital,UnitedHealthcare,Cardiology,Z00.00,2026-10-29,2741.78,2741.78,paid
+CLM-100087,PAT-1075,Metro Urgent Care,UnitedHealthcare,Orthopedics,J06.9,2026-07-21,1803.45,1803.45,paid
+CLM-100088,PAT-1157,Riverside General Hospital,UnitedHealthcare,Pediatrics,M25.561,2026-03-03,65.18,0.00,denied
+CLM-100089,PAT-1170,Cascade Imaging Center,BlueCross,Orthopedics,I10,2026-11-17,132.66,132.66,paid
+CLM-100090,PAT-1164,Riverside General Hospital,Cigna,Urgent Care,M25.561,2026-04-24,115.43,115.43,paid
+CLM-100091,PAT-1112,Metro Urgent Care,UnitedHealthcare,Cardiology,M25.561,2026-01-21,1704.90,1704.90,paid
+CLM-100092,PAT-1014,Northgate Medical Center,Cigna,Imaging,J45.909,2026-03-12,2638.83,2638.83,paid
+CLM-100093,PAT-1046,Summit Orthopedics,MedicareAdv,Pediatrics,M25.561,2026-09-20,2594.07,2594.07,paid
+CLM-100094,PAT-1108,Metro Urgent Care,BlueCross,Orthopedics,I10,2026-10-01,3994.16,3994.16,paid
+CLM-100095,PAT-1105,Northgate Medical Center,BlueCross,Primary Care,E11.9,2026-08-07,734.81,0.00,denied
+CLM-100096,PAT-1022,Summit Orthopedics,Aetna,Pediatrics,I10,2026-06-07,681.94,681.94,paid
+CLM-100097,PAT-1208,Riverside General Hospital,MedicareAdv,Pediatrics,M54.5,2026-08-25,3601.57,0.00,denied
+CLM-100098,PAT-1103,Harborview Pediatrics,Cigna,Orthopedics,I10,2026-06-12,58.87,0.00,denied
+CLM-100099,PAT-1156,Lakeside Clinic,Aetna,Imaging,Z00.00,2026-08-07,1193.80,1193.80,paid
+CLM-100100,PAT-1005,Cascade Imaging Center,BlueCross,Urgent Care,J45.909,2026-02-23,1374.02,0.00,denied
+CLM-100101,PAT-1020,Metro Urgent Care,BlueCross,Primary Care,E11.9,2026-01-16,1033.10,1033.10,paid
+CLM-100102,PAT-1202,Riverside General Hospital,BlueCross,Primary Care,Z00.00,2026-06-27,3224.58,3224.58,paid
+CLM-100103,PAT-1025,Summit Orthopedics,BlueCross,Pediatrics,J45.909,2026-09-15,2321.54,2321.54,paid
+CLM-100104,PAT-1097,Cascade Imaging Center,Cigna,Cardiology,J45.909,2026-11-02,1909.58,1909.58,paid
+CLM-100105,PAT-1218,Northgate Medical Center,Aetna,Imaging,J45.909,2026-10-29,730.82,730.82,paid
+CLM-100106,PAT-1082,Summit Orthopedics,MedicareAdv,Cardiology,E11.9,2026-08-28,2310.13,2310.13,paid
+CLM-100107,PAT-1042,Harborview Pediatrics,MedicareAdv,Orthopedics,R07.9,2026-10-25,3732.24,3732.24,paid
+CLM-100108,PAT-1008,Harborview Pediatrics,Aetna,Orthopedics,J45.909,2026-01-13,3905.55,3905.55,paid
+CLM-100109,PAT-1188,Cascade Imaging Center,UnitedHealthcare,Orthopedics,E11.9,2026-08-20,3225.46,3225.46,paid
+CLM-100110,PAT-1072,Summit Orthopedics,MedicareAdv,Cardiology,I10,2026-06-08,1178.73,1178.73,paid
+CLM-100111,PAT-1053,Summit Orthopedics,MedicareAdv,Cardiology,M25.561,2026-07-20,4065.47,0.00,denied
+CLM-100112,PAT-1081,Elm Street Family Practice,MedicareAdv,Primary Care,E11.9,2026-02-10,4131.62,0.00,denied
+CLM-100113,PAT-1166,Harborview Pediatrics,UnitedHealthcare,Pediatrics,M25.561,2026-08-11,1173.94,1173.94,paid
+CLM-100114,PAT-1151,Harborview Pediatrics,Aetna,Orthopedics,R07.9,2026-05-14,406.35,406.35,paid
+CLM-100115,PAT-1234,Cascade Imaging Center,BlueCross,Primary Care,M25.561,2026-01-04,3298.39,0.00,denied
+CLM-100116,PAT-1104,Lakeside Clinic,UnitedHealthcare,Pediatrics,J06.9,2026-02-05,2877.95,2877.95,paid
+CLM-100117,PAT-1095,Metro Urgent Care,Cigna,Imaging,Z00.00,2026-07-23,730.95,730.95,paid
+CLM-100118,PAT-1096,Elm Street Family Practice,UnitedHealthcare,Urgent Care,R07.9,2026-11-09,740.26,740.26,paid
+CLM-100119,PAT-1135,Elm Street Family Practice,Cigna,Pediatrics,M25.561,2026-06-01,2719.55,0.00,pending
+CLM-100120,PAT-1180,Elm Street Family Practice,Aetna,Urgent Care,J45.909,2026-08-10,4189.42,4189.42,paid
+CLM-100121,PAT-1110,Riverside General Hospital,Cigna,Cardiology,J06.9,2026-09-25,1286.69,0.00,pending
+CLM-100122,PAT-1211,Northgate Medical Center,MedicareAdv,Cardiology,J45.909,2026-02-06,3151.48,0.00,denied
+CLM-100123,PAT-1169,Lakeside Clinic,UnitedHealthcare,Imaging,J45.909,2026-04-22,112.47,112.47,paid
+CLM-100124,PAT-1224,Metro Urgent Care,MedicareAdv,Imaging,Z00.00,2026-05-19,3092.28,3092.28,paid
+CLM-100125,PAT-1051,Lakeside Clinic,UnitedHealthcare,Orthopedics,R07.9,2026-12-01,2596.77,2596.77,paid
+CLM-100126,PAT-1012,Cascade Imaging Center,UnitedHealthcare,Orthopedics,E11.9,2026-06-23,2017.95,2017.95,paid
+CLM-100127,PAT-1104,Northgate Medical Center,BlueCross,Imaging,E11.9,2026-11-19,2977.47,2977.47,paid
+CLM-100128,PAT-1148,Riverside General Hospital,MedicareAdv,Imaging,J45.909,2026-07-22,883.07,883.07,paid
+CLM-100129,PAT-1010,Elm Street Family Practice,MedicareAdv,Imaging,R07.9,2026-11-11,725.66,725.66,paid
+CLM-100130,PAT-1129,Riverside General Hospital,MedicareAdv,Urgent Care,Z00.00,2026-08-25,3042.88,3042.88,paid
+CLM-100131,PAT-1138,Summit Orthopedics,UnitedHealthcare,Imaging,M25.561,2026-10-20,60.72,0.00,denied
+CLM-100132,PAT-1004,Lakeside Clinic,Aetna,Orthopedics,E11.9,2026-11-10,1623.47,1623.47,paid
+CLM-100133,PAT-1167,Elm Street Family Practice,Aetna,Cardiology,R07.9,2026-11-14,2936.13,2936.13,paid
+CLM-100134,PAT-1235,Lakeside Clinic,BlueCross,Cardiology,Z00.00,2026-11-18,953.42,953.42,paid
+CLM-100135,PAT-1215,Cascade Imaging Center,Cigna,Pediatrics,J45.909,2026-10-28,805.70,0.00,pending
+CLM-100136,PAT-1226,Northgate Medical Center,BlueCross,Urgent Care,E11.9,2026-05-30,916.72,0.00,denied
+CLM-100137,PAT-1215,Metro Urgent Care,UnitedHealthcare,Imaging,J06.9,2026-10-20,3857.05,3857.05,paid
+CLM-100138,PAT-1114,Metro Urgent Care,MedicareAdv,Cardiology,M25.561,2026-02-23,2475.50,2475.50,paid
+CLM-100139,PAT-1205,Metro Urgent Care,Cigna,Primary Care,Z00.00,2026-05-03,2384.77,0.00,denied
+CLM-100140,PAT-1189,Lakeside Clinic,BlueCross,Imaging,M54.5,2026-04-08,205.20,0.00,denied
+CLM-100141,PAT-1082,Northgate Medical Center,MedicareAdv,Orthopedics,M54.5,2026-03-15,3146.93,3146.93,paid
+CLM-100142,PAT-1168,Lakeside Clinic,MedicareAdv,Primary Care,E11.9,2026-01-05,2358.58,0.00,pending
+CLM-100143,PAT-1202,Riverside General Hospital,UnitedHealthcare,Orthopedics,I10,2026-07-28,239.73,239.73,paid
+CLM-100144,PAT-1087,Harborview Pediatrics,BlueCross,Primary Care,J45.909,2026-10-17,936.36,0.00,pending
+CLM-100145,PAT-1168,Northgate Medical Center,MedicareAdv,Pediatrics,J06.9,2026-11-03,2253.98,2253.98,paid
+CLM-100146,PAT-1042,Riverside General Hospital,Aetna,Orthopedics,E11.9,2026-11-04,801.77,801.77,paid
+CLM-100147,PAT-1028,Elm Street Family Practice,Cigna,Orthopedics,J45.909,2026-07-19,2555.24,0.00,denied
+CLM-100148,PAT-1114,Riverside General Hospital,MedicareAdv,Orthopedics,J06.9,2026-10-20,3202.66,3202.66,paid
+CLM-100149,PAT-1111,Lakeside Clinic,MedicareAdv,Orthopedics,I10,2026-11-23,4000.37,0.00,pending
+CLM-100150,PAT-1060,Summit Orthopedics,MedicareAdv,Imaging,M54.5,2026-04-12,66.91,66.91,paid
+CLM-100151,PAT-1076,Summit Orthopedics,BlueCross,Primary Care,M54.5,2026-03-28,1108.44,1108.44,paid
+CLM-100152,PAT-1123,Metro Urgent Care,UnitedHealthcare,Imaging,I10,2026-05-01,928.96,0.00,denied
+CLM-100153,PAT-1127,Summit Orthopedics,BlueCross,Cardiology,R07.9,2026-01-14,2829.54,2829.54,paid
+CLM-100154,PAT-1047,Elm Street Family Practice,MedicareAdv,Urgent Care,Z00.00,2026-08-10,87.05,0.00,denied
+CLM-100155,PAT-1081,Metro Urgent Care,BlueCross,Primary Care,M25.561,2026-01-08,4169.08,4169.08,paid
+CLM-100156,PAT-1198,Northgate Medical Center,Cigna,Primary Care,I10,2026-10-24,1934.49,0.00,denied
+CLM-100157,PAT-1023,Northgate Medical Center,MedicareAdv,Pediatrics,E11.9,2026-04-03,3223.17,3223.17,paid
+CLM-100158,PAT-1140,Metro Urgent Care,UnitedHealthcare,Urgent Care,J45.909,2026-06-08,3539.99,3539.99,paid
+CLM-100159,PAT-1049,Elm Street Family Practice,BlueCross,Orthopedics,J45.909,2026-06-05,1689.06,0.00,denied
+CLM-100160,PAT-1013,Elm Street Family Practice,UnitedHealthcare,Cardiology,E11.9,2026-04-10,3988.91,3988.91,paid
+CLM-100161,PAT-1165,Northgate Medical Center,Aetna,Orthopedics,M54.5,2026-08-05,875.46,875.46,paid
+CLM-100162,PAT-1081,Summit Orthopedics,MedicareAdv,Pediatrics,J45.909,2026-02-28,2770.89,2770.89,paid
+CLM-100163,PAT-1122,Harborview Pediatrics,BlueCross,Cardiology,I10,2026-10-12,1871.63,1871.63,paid
+CLM-100164,PAT-1074,Harborview Pediatrics,BlueCross,Pediatrics,Z00.00,2026-05-15,872.77,872.77,paid
+CLM-100165,PAT-1014,Riverside General Hospital,BlueCross,Cardiology,M25.561,2026-08-23,1099.39,1099.39,paid
+CLM-100166,PAT-1022,Riverside General Hospital,UnitedHealthcare,Pediatrics,M25.561,2026-07-02,668.35,668.35,paid
+CLM-100167,PAT-1047,Cascade Imaging Center,MedicareAdv,Primary Care,R07.9,2026-11-07,3369.76,3369.76,paid
+CLM-100168,PAT-1020,Riverside General Hospital,BlueCross,Cardiology,J45.909,2026-10-31,2699.23,2699.23,paid
+CLM-100169,PAT-1224,Cascade Imaging Center,Aetna,Primary Care,M25.561,2026-05-19,2567.10,0.00,pending
+CLM-100170,PAT-1053,Elm Street Family Practice,UnitedHealthcare,Urgent Care,E11.9,2026-01-18,4168.58,0.00,denied
+CLM-100171,PAT-1173,Summit Orthopedics,Aetna,Urgent Care,E11.9,2026-03-05,2570.30,0.00,denied
+CLM-100172,PAT-1063,Elm Street Family Practice,MedicareAdv,Imaging,J06.9,2026-02-16,2155.95,0.00,pending
+CLM-100173,PAT-1228,Riverside General Hospital,Aetna,Primary Care,I10,2026-06-27,2966.76,2966.76,paid
+CLM-100174,PAT-1066,Metro Urgent Care,Cigna,Orthopedics,J06.9,2026-01-09,3787.88,0.00,pending
+CLM-100175,PAT-1115,Lakeside Clinic,BlueCross,Cardiology,R07.9,2026-10-19,3808.71,3808.71,paid
+CLM-100176,PAT-1154,Lakeside Clinic,UnitedHealthcare,Pediatrics,M54.5,2026-05-21,2919.93,2919.93,paid
+CLM-100177,PAT-1038,Harborview Pediatrics,Aetna,Imaging,J06.9,2026-11-26,188.60,188.60,paid
+CLM-100178,PAT-1019,Harborview Pediatrics,MedicareAdv,Orthopedics,Z00.00,2026-01-31,3470.30,3470.30,paid
+CLM-100179,PAT-1078,Metro Urgent Care,UnitedHealthcare,Urgent Care,J06.9,2026-04-05,928.11,928.11,paid
+CLM-100180,PAT-1175,Lakeside Clinic,UnitedHealthcare,Imaging,Z00.00,2026-04-26,691.19,691.19,paid
+CLM-100181,PAT-1060,Riverside General Hospital,UnitedHealthcare,Primary Care,M54.5,2026-11-26,4097.74,4097.74,paid
+CLM-100182,PAT-1043,Riverside General Hospital,UnitedHealthcare,Orthopedics,I10,2026-06-20,1170.09,0.00,pending
+CLM-100183,PAT-1015,Cascade Imaging Center,BlueCross,Cardiology,J45.909,2026-03-01,3715.16,3715.16,paid
+CLM-100184,PAT-1104,Elm Street Family Practice,Cigna,Orthopedics,I10,2026-07-24,2492.56,0.00,pending
+CLM-100185,PAT-1039,Summit Orthopedics,Aetna,Pediatrics,Z00.00,2026-01-04,1876.23,1876.23,paid
+CLM-100186,PAT-1014,Harborview Pediatrics,BlueCross,Primary Care,J06.9,2026-11-15,4034.09,4034.09,paid
+CLM-100187,PAT-1188,Harborview Pediatrics,Cigna,Urgent Care,M25.561,2026-03-11,202.89,202.89,paid
+CLM-100188,PAT-1058,Harborview Pediatrics,BlueCross,Pediatrics,J45.909,2026-11-17,3286.44,3286.44,paid
+CLM-100189,PAT-1108,Lakeside Clinic,Cigna,Imaging,Z00.00,2026-07-25,852.28,852.28,paid
+CLM-100190,PAT-1238,Harborview Pediatrics,BlueCross,Primary Care,Z00.00,2026-09-16,2443.52,2443.52,paid
+CLM-100191,PAT-1004,Metro Urgent Care,MedicareAdv,Imaging,J45.909,2026-06-11,1096.42,0.00,denied
+CLM-100192,PAT-1186,Harborview Pediatrics,MedicareAdv,Cardiology,M54.5,2026-03-06,3950.53,3950.53,paid
+CLM-100193,PAT-1030,Harborview Pediatrics,MedicareAdv,Imaging,M25.561,2026-11-04,427.03,427.03,paid
+CLM-100194,PAT-1211,Northgate Medical Center,BlueCross,Imaging,M25.561,2026-11-08,2795.91,0.00,pending
+CLM-100195,PAT-1186,Cascade Imaging Center,BlueCross,Primary Care,R07.9,2026-01-02,3922.79,3922.79,paid
+CLM-100196,PAT-1227,Harborview Pediatrics,MedicareAdv,Pediatrics,M25.561,2026-02-12,3102.77,3102.77,paid
+CLM-100197,PAT-1060,Metro Urgent Care,Cigna,Urgent Care,Z00.00,2026-01-20,588.03,588.03,paid
+CLM-100198,PAT-1057,Metro Urgent Care,BlueCross,Pediatrics,M25.561,2026-04-02,2033.85,0.00,denied
+CLM-100199,PAT-1070,Cascade Imaging Center,BlueCross,Pediatrics,M25.561,2026-06-10,702.09,702.09,paid
+CLM-100200,PAT-1033,Riverside General Hospital,Aetna,Urgent Care,M54.5,2026-10-10,900.58,900.58,paid
+CLM-100201,PAT-1148,Lakeside Clinic,UnitedHealthcare,Cardiology,R07.9,2026-04-17,3141.19,3141.19,paid
+CLM-100202,PAT-1207,Summit Orthopedics,UnitedHealthcare,Pediatrics,I10,2026-06-17,558.65,558.65,paid
+CLM-100203,PAT-1151,Lakeside Clinic,MedicareAdv,Primary Care,R07.9,2026-10-22,465.18,0.00,pending
+CLM-100204,PAT-1179,Lakeside Clinic,Aetna,Imaging,J45.909,2026-09-24,1067.05,1067.05,paid
+CLM-100205,PAT-1239,Northgate Medical Center,UnitedHealthcare,Primary Care,M25.561,2026-05-12,3822.33,0.00,pending
+CLM-100206,PAT-1019,Riverside General Hospital,Aetna,Pediatrics,Z00.00,2026-03-18,894.64,894.64,paid
+CLM-100207,PAT-1053,Northgate Medical Center,Aetna,Imaging,E11.9,2026-08-20,1681.63,0.00,denied
+CLM-100208,PAT-1228,Cascade Imaging Center,UnitedHealthcare,Primary Care,J45.909,2026-05-10,1854.18,0.00,denied
+CLM-100209,PAT-1074,Summit Orthopedics,Cigna,Cardiology,M54.5,2026-09-15,864.12,864.12,paid
+CLM-100210,PAT-1148,Lakeside Clinic,BlueCross,Urgent Care,R07.9,2026-06-07,3167.77,0.00,pending
+CLM-100211,PAT-1051,Metro Urgent Care,UnitedHealthcare,Imaging,E11.9,2026-01-08,4086.09,4086.09,paid
+CLM-100212,PAT-1184,Riverside General Hospital,BlueCross,Orthopedics,M25.561,2026-06-01,462.77,462.77,paid
+CLM-100213,PAT-1111,Harborview Pediatrics,UnitedHealthcare,Orthopedics,M54.5,2026-09-19,2775.75,2775.75,paid
+CLM-100214,PAT-1090,Cascade Imaging Center,Cigna,Cardiology,J06.9,2026-05-15,674.82,0.00,denied
+CLM-100215,PAT-1029,Riverside General Hospital,Aetna,Urgent Care,M54.5,2026-09-21,2509.62,2509.62,paid
+CLM-100216,PAT-1015,Lakeside Clinic,BlueCross,Cardiology,Z00.00,2026-08-14,3480.29,0.00,denied
+CLM-100217,PAT-1080,Cascade Imaging Center,UnitedHealthcare,Cardiology,R07.9,2026-07-26,3902.50,3902.50,paid
+CLM-100218,PAT-1085,Elm Street Family Practice,UnitedHealthcare,Pediatrics,J06.9,2026-10-24,3682.17,0.00,pending
+CLM-100219,PAT-1123,Harborview Pediatrics,BlueCross,Pediatrics,J45.909,2026-08-01,1187.04,1187.04,paid
+CLM-100220,PAT-1147,Northgate Medical Center,MedicareAdv,Urgent Care,M54.5,2026-04-09,3498.43,3498.43,paid
+CLM-100221,PAT-1135,Northgate Medical Center,Cigna,Primary Care,M54.5,2026-07-11,164.95,164.95,paid
+CLM-100222,PAT-1227,Lakeside Clinic,Aetna,Primary Care,I10,2026-08-06,1494.98,1494.98,paid
+CLM-100223,PAT-1126,Harborview Pediatrics,UnitedHealthcare,Orthopedics,E11.9,2026-01-01,1032.12,1032.12,paid
+CLM-100224,PAT-1094,Harborview Pediatrics,UnitedHealthcare,Imaging,R07.9,2026-03-05,719.67,719.67,paid
+CLM-100225,PAT-1216,Northgate Medical Center,Aetna,Pediatrics,M25.561,2026-10-28,511.67,0.00,pending
+CLM-100226,PAT-1156,Lakeside Clinic,MedicareAdv,Pediatrics,J06.9,2026-01-05,4144.43,4144.43,paid
+CLM-100227,PAT-1155,Lakeside Clinic,UnitedHealthcare,Urgent Care,M54.5,2026-11-13,3407.87,0.00,pending
+CLM-100228,PAT-1041,Cascade Imaging Center,Cigna,Orthopedics,J45.909,2026-08-26,3120.94,3120.94,paid
+CLM-100229,PAT-1037,Metro Urgent Care,Cigna,Orthopedics,J06.9,2026-11-23,3333.35,3333.35,paid
+CLM-100230,PAT-1170,Lakeside Clinic,Cigna,Orthopedics,Z00.00,2026-08-21,994.07,994.07,paid
+CLM-100231,PAT-1180,Metro Urgent Care,UnitedHealthcare,Imaging,E11.9,2026-10-20,476.15,476.15,paid
+CLM-100232,PAT-1190,Metro Urgent Care,UnitedHealthcare,Primary Care,I10,2026-02-14,2210.39,2210.39,paid
+CLM-100233,PAT-1101,Lakeside Clinic,Aetna,Imaging,Z00.00,2026-02-11,1729.90,0.00,denied
+CLM-100234,PAT-1013,Summit Orthopedics,MedicareAdv,Orthopedics,J06.9,2026-05-22,2101.25,2101.25,paid
+CLM-100235,PAT-1036,Northgate Medical Center,BlueCross,Primary Care,J45.909,2026-08-01,2734.89,2734.89,paid
+CLM-100236,PAT-1228,Cascade Imaging Center,UnitedHealthcare,Cardiology,E11.9,2026-10-25,3520.69,0.00,denied
+CLM-100237,PAT-1161,Cascade Imaging Center,BlueCross,Orthopedics,E11.9,2026-03-04,401.45,401.45,paid
+CLM-100238,PAT-1061,Cascade Imaging Center,UnitedHealthcare,Cardiology,M25.561,2026-02-09,2650.07,2650.07,paid
+CLM-100239,PAT-1043,Metro Urgent Care,Cigna,Imaging,Z00.00,2026-09-07,120.52,120.52,paid
+CLM-100240,PAT-1036,Summit Orthopedics,UnitedHealthcare,Primary Care,M54.5,2026-02-16,4153.66,0.00,denied
+CLM-100241,PAT-1120,Riverside General Hospital,Aetna,Pediatrics,J45.909,2026-03-30,2753.11,0.00,denied
+CLM-100242,PAT-1140,Riverside General Hospital,Cigna,Pediatrics,Z00.00,2026-10-27,4136.56,4136.56,paid
+CLM-100243,PAT-1039,Lakeside Clinic,Cigna,Primary Care,Z00.00,2026-08-13,1319.02,1319.02,paid
+CLM-100244,PAT-1163,Elm Street Family Practice,MedicareAdv,Pediatrics,I10,2026-02-24,4105.15,0.00,pending
+CLM-100245,PAT-1226,Harborview Pediatrics,BlueCross,Primary Care,I10,2026-10-04,384.94,384.94,paid
+CLM-100246,PAT-1213,Elm Street Family Practice,Aetna,Urgent Care,E11.9,2026-08-17,2796.85,2796.85,paid
+CLM-100247,PAT-1158,Summit Orthopedics,Aetna,Orthopedics,R07.9,2026-07-03,740.41,740.41,paid
+CLM-100248,PAT-1026,Northgate Medical Center,BlueCross,Orthopedics,I10,2026-05-07,3219.79,3219.79,paid
+CLM-100249,PAT-1047,Summit Orthopedics,Cigna,Cardiology,M54.5,2026-09-25,1979.28,1979.28,paid
+CLM-100250,PAT-1162,Riverside General Hospital,Cigna,Pediatrics,J45.909,2026-11-19,612.38,612.38,paid
+CLM-100251,PAT-1008,Harborview Pediatrics,Aetna,Urgent Care,M25.561,2026-10-21,3606.80,3606.80,paid
+CLM-100252,PAT-1209,Harborview Pediatrics,Cigna,Orthopedics,R07.9,2026-05-02,3375.55,3375.55,paid
+CLM-100253,PAT-1119,Lakeside Clinic,BlueCross,Cardiology,Z00.00,2026-05-08,507.16,0.00,pending
+CLM-100254,PAT-1179,Elm Street Family Practice,MedicareAdv,Orthopedics,E11.9,2026-11-05,1968.32,1968.32,paid
+CLM-100255,PAT-1061,Lakeside Clinic,MedicareAdv,Cardiology,R07.9,2026-07-28,3949.09,3949.09,paid
+CLM-100256,PAT-1020,Cascade Imaging Center,Aetna,Urgent Care,R07.9,2026-11-17,1079.46,0.00,pending
+CLM-100257,PAT-1150,Harborview Pediatrics,BlueCross,Urgent Care,M54.5,2026-11-06,799.93,799.93,paid
+CLM-100258,PAT-1013,Summit Orthopedics,BlueCross,Urgent Care,Z00.00,2026-05-26,1590.29,0.00,pending
+CLM-100259,PAT-1096,Metro Urgent Care,MedicareAdv,Primary Care,E11.9,2026-08-16,2225.00,2225.00,paid
+CLM-100260,PAT-1123,Riverside General Hospital,MedicareAdv,Primary Care,E11.9,2026-07-13,1993.16,0.00,denied
+CLM-100261,PAT-1162,Summit Orthopedics,Cigna,Urgent Care,J06.9,2026-09-15,3087.13,3087.13,paid
+CLM-100262,PAT-1214,Riverside General Hospital,UnitedHealthcare,Orthopedics,M25.561,2026-07-26,3166.58,3166.58,paid
+CLM-100263,PAT-1215,Elm Street Family Practice,Cigna,Urgent Care,M25.561,2026-08-14,2602.30,2602.30,paid
+CLM-100264,PAT-1071,Lakeside Clinic,Cigna,Cardiology,J06.9,2026-01-08,139.92,139.92,paid
+CLM-100265,PAT-1109,Elm Street Family Practice,BlueCross,Orthopedics,M54.5,2026-11-05,607.52,607.52,paid
+CLM-100266,PAT-1235,Elm Street Family Practice,BlueCross,Urgent Care,M54.5,2026-02-08,421.65,421.65,paid
+CLM-100267,PAT-1000,Elm Street Family Practice,BlueCross,Orthopedics,M25.561,2026-10-21,4152.97,4152.97,paid
+CLM-100268,PAT-1194,Harborview Pediatrics,Cigna,Pediatrics,J06.9,2026-03-21,3528.51,3528.51,paid
+CLM-100269,PAT-1073,Summit Orthopedics,BlueCross,Pediatrics,J45.909,2026-04-26,1233.09,1233.09,paid
+CLM-100270,PAT-1206,Elm Street Family Practice,UnitedHealthcare,Imaging,J06.9,2026-08-21,3143.40,3143.40,paid
+CLM-100271,PAT-1080,Metro Urgent Care,Cigna,Cardiology,J45.909,2026-08-30,1977.66,0.00,denied
+CLM-100272,PAT-1213,Cascade Imaging Center,Cigna,Primary Care,R07.9,2026-08-14,409.77,409.77,paid
+CLM-100273,PAT-1027,Lakeside Clinic,Cigna,Cardiology,J06.9,2026-06-07,402.83,0.00,denied
+CLM-100274,PAT-1145,Elm Street Family Practice,Aetna,Urgent Care,J06.9,2026-03-12,1240.07,0.00,pending
+CLM-100275,PAT-1035,Northgate Medical Center,Cigna,Imaging,J06.9,2026-02-14,4082.44,4082.44,paid
+CLM-100276,PAT-1128,Lakeside Clinic,Cigna,Primary Care,J45.909,2026-06-22,3700.42,3700.42,paid
+CLM-100277,PAT-1093,Metro Urgent Care,Aetna,Urgent Care,M25.561,2026-01-17,4127.44,0.00,denied
+CLM-100278,PAT-1230,Northgate Medical Center,Aetna,Primary Care,M54.5,2026-04-04,1749.77,0.00,denied
+CLM-100279,PAT-1146,Metro Urgent Care,MedicareAdv,Orthopedics,I10,2026-11-26,1525.64,0.00,denied
+CLM-100280,PAT-1053,Metro Urgent Care,UnitedHealthcare,Urgent Care,E11.9,2026-03-09,4193.89,4193.89,paid
+CLM-100281,PAT-1172,Northgate Medical Center,Cigna,Urgent Care,M25.561,2026-06-04,1172.76,1172.76,paid
+CLM-100282,PAT-1128,Northgate Medical Center,BlueCross,Primary Care,J45.909,2026-03-15,1916.71,1916.71,paid
+CLM-100283,PAT-1177,Harborview Pediatrics,UnitedHealthcare,Orthopedics,R07.9,2026-04-07,249.82,0.00,denied
+CLM-100284,PAT-1191,Riverside General Hospital,BlueCross,Orthopedics,J45.909,2026-05-28,1459.04,1459.04,paid
+CLM-100285,PAT-1190,Summit Orthopedics,MedicareAdv,Urgent Care,Z00.00,2026-05-08,661.13,661.13,paid
+CLM-100286,PAT-1018,Summit Orthopedics,UnitedHealthcare,Cardiology,Z00.00,2026-03-01,574.58,574.58,paid
+CLM-100287,PAT-1219,Harborview Pediatrics,UnitedHealthcare,Urgent Care,M54.5,2026-06-26,2178.54,2178.54,paid
+CLM-100288,PAT-1090,Metro Urgent Care,UnitedHealthcare,Urgent Care,E11.9,2026-04-12,1077.02,1077.02,paid
+CLM-100289,PAT-1091,Northgate Medical Center,BlueCross,Imaging,J45.909,2026-06-16,3571.72,0.00,denied
+CLM-100290,PAT-1127,Northgate Medical Center,Aetna,Urgent Care,J06.9,2026-10-26,1439.22,1439.22,paid
+CLM-100291,PAT-1217,Lakeside Clinic,MedicareAdv,Primary Care,M54.5,2026-07-13,134.27,134.27,paid
+CLM-100292,PAT-1116,Lakeside Clinic,UnitedHealthcare,Imaging,I10,2026-02-09,1787.84,1787.84,paid
+CLM-100293,PAT-1042,Elm Street Family Practice,Cigna,Urgent Care,R07.9,2026-04-19,3163.13,3163.13,paid
+CLM-100294,PAT-1171,Summit Orthopedics,BlueCross,Pediatrics,J06.9,2026-03-11,3680.73,3680.73,paid
+CLM-100295,PAT-1125,Northgate Medical Center,BlueCross,Urgent Care,J45.909,2026-02-10,4072.88,4072.88,paid
+CLM-100296,PAT-1020,Northgate Medical Center,BlueCross,Pediatrics,J06.9,2026-01-06,382.67,382.67,paid
+CLM-100297,PAT-1136,Cascade Imaging Center,UnitedHealthcare,Primary Care,M25.561,2026-08-22,3624.42,3624.42,paid
+CLM-100298,PAT-1191,Harborview Pediatrics,MedicareAdv,Primary Care,I10,2026-01-11,3614.59,3614.59,paid
+CLM-100299,PAT-1124,Harborview Pediatrics,UnitedHealthcare,Imaging,R07.9,2026-06-21,2485.93,2485.93,paid
+CLM-100300,PAT-1155,Elm Street Family Practice,Aetna,Urgent Care,R07.9,2026-04-24,1813.85,1813.85,paid
+CLM-100301,PAT-1233,Northgate Medical Center,UnitedHealthcare,Orthopedics,J06.9,2026-04-08,1647.92,0.00,denied
+CLM-100302,PAT-1114,Elm Street Family Practice,Cigna,Imaging,I10,2026-06-05,365.61,365.61,paid
+CLM-100303,PAT-1032,Elm Street Family Practice,UnitedHealthcare,Orthopedics,E11.9,2026-04-13,2367.15,2367.15,paid
+CLM-100304,PAT-1148,Harborview Pediatrics,Aetna,Imaging,Z00.00,2026-12-01,1788.92,1788.92,paid
+CLM-100305,PAT-1193,Northgate Medical Center,UnitedHealthcare,Cardiology,Z00.00,2026-05-24,3997.98,3997.98,paid
+CLM-100306,PAT-1074,Elm Street Family Practice,BlueCross,Cardiology,Z00.00,2026-04-07,3185.62,3185.62,paid
+CLM-100307,PAT-1015,Northgate Medical Center,Aetna,Primary Care,I10,2026-10-30,515.58,515.58,paid
+CLM-100308,PAT-1182,Metro Urgent Care,UnitedHealthcare,Imaging,Z00.00,2026-07-25,3427.81,3427.81,paid
+CLM-100309,PAT-1136,Elm Street Family Practice,Aetna,Pediatrics,J06.9,2026-09-29,1522.66,1522.66,paid
+CLM-100310,PAT-1095,Cascade Imaging Center,BlueCross,Cardiology,M54.5,2026-03-01,1596.53,1596.53,paid
+CLM-100311,PAT-1140,Riverside General Hospital,MedicareAdv,Orthopedics,M54.5,2026-07-16,2755.09,2755.09,paid
+CLM-100312,PAT-1034,Elm Street Family Practice,UnitedHealthcare,Pediatrics,I10,2026-09-18,2613.15,2613.15,paid
+CLM-100313,PAT-1148,Summit Orthopedics,Aetna,Cardiology,M54.5,2026-05-31,2428.52,2428.52,paid
+CLM-100314,PAT-1188,Riverside General Hospital,Aetna,Urgent Care,E11.9,2026-03-22,2626.32,2626.32,paid
+CLM-100315,PAT-1065,Elm Street Family Practice,BlueCross,Orthopedics,M25.561,2026-11-01,1706.57,1706.57,paid
+CLM-100316,PAT-1132,Summit Orthopedics,UnitedHealthcare,Primary Care,Z00.00,2026-05-06,640.86,640.86,paid
+CLM-100317,PAT-1098,Metro Urgent Care,UnitedHealthcare,Cardiology,M25.561,2026-07-30,2253.03,2253.03,paid
+CLM-100318,PAT-1061,Elm Street Family Practice,Cigna,Primary Care,Z00.00,2026-04-01,2982.83,0.00,denied
+CLM-100319,PAT-1165,Cascade Imaging Center,BlueCross,Imaging,I10,2026-11-17,1092.68,0.00,denied
+CLM-100320,PAT-1206,Harborview Pediatrics,BlueCross,Cardiology,E11.9,2026-03-08,658.28,0.00,denied
+CLM-100321,PAT-1204,Elm Street Family Practice,Cigna,Cardiology,J06.9,2026-02-09,2058.86,2058.86,paid
+CLM-100322,PAT-1100,Lakeside Clinic,MedicareAdv,Cardiology,R07.9,2026-01-14,1466.51,1466.51,paid
+CLM-100323,PAT-1077,Elm Street Family Practice,UnitedHealthcare,Cardiology,J06.9,2026-11-20,861.70,0.00,denied
+CLM-100324,PAT-1178,Riverside General Hospital,BlueCross,Urgent Care,M54.5,2026-01-05,359.05,359.05,paid
+CLM-100325,PAT-1194,Summit Orthopedics,UnitedHealthcare,Imaging,I10,2026-10-31,3274.45,3274.45,paid
+CLM-100326,PAT-1040,Summit Orthopedics,Cigna,Imaging,R07.9,2026-04-24,3429.92,0.00,denied
+CLM-100327,PAT-1114,Harborview Pediatrics,Aetna,Imaging,I10,2026-05-21,4003.46,4003.46,paid
+CLM-100328,PAT-1163,Lakeside Clinic,UnitedHealthcare,Urgent Care,R07.9,2026-11-03,4168.32,0.00,denied
+CLM-100329,PAT-1103,Summit Orthopedics,Aetna,Cardiology,J06.9,2026-03-06,3926.52,0.00,pending
+CLM-100330,PAT-1173,Riverside General Hospital,BlueCross,Urgent Care,M25.561,2026-01-05,2390.32,0.00,pending
+CLM-100331,PAT-1051,Northgate Medical Center,UnitedHealthcare,Pediatrics,Z00.00,2026-10-27,985.06,985.06,paid
+CLM-100332,PAT-1212,Metro Urgent Care,BlueCross,Orthopedics,R07.9,2026-01-14,3478.99,0.00,denied
+CLM-100333,PAT-1054,Riverside General Hospital,MedicareAdv,Imaging,E11.9,2026-10-28,502.40,502.40,paid
+CLM-100334,PAT-1103,Lakeside Clinic,BlueCross,Pediatrics,J45.909,2026-03-09,3246.95,3246.95,paid
+CLM-100335,PAT-1139,Lakeside Clinic,UnitedHealthcare,Orthopedics,M54.5,2026-02-12,2098.79,2098.79,paid
+CLM-100336,PAT-1133,Summit Orthopedics,Cigna,Orthopedics,I10,2026-09-27,925.31,925.31,paid
+CLM-100337,PAT-1061,Northgate Medical Center,Aetna,Orthopedics,E11.9,2026-04-23,781.30,781.30,paid
+CLM-100338,PAT-1055,Cascade Imaging Center,Cigna,Urgent Care,Z00.00,2026-08-06,1526.11,1526.11,paid
+CLM-100339,PAT-1090,Riverside General Hospital,BlueCross,Orthopedics,I10,2026-04-30,3224.48,0.00,pending
+CLM-100340,PAT-1087,Metro Urgent Care,BlueCross,Urgent Care,E11.9,2026-01-20,1852.94,1852.94,paid
+CLM-100341,PAT-1062,Summit Orthopedics,UnitedHealthcare,Urgent Care,J06.9,2026-11-28,1716.14,0.00,pending
+CLM-100342,PAT-1152,Summit Orthopedics,Cigna,Pediatrics,Z00.00,2026-02-25,1009.49,1009.49,paid
+CLM-100343,PAT-1130,Riverside General Hospital,BlueCross,Cardiology,M25.561,2026-06-23,2862.19,2862.19,paid
+CLM-100344,PAT-1022,Riverside General Hospital,Aetna,Pediatrics,Z00.00,2026-02-12,3176.20,3176.20,paid
+CLM-100345,PAT-1205,Summit Orthopedics,UnitedHealthcare,Orthopedics,M54.5,2026-01-05,3966.15,3966.15,paid
+CLM-100346,PAT-1090,Metro Urgent Care,UnitedHealthcare,Urgent Care,J06.9,2026-07-12,1755.28,1755.28,paid
+CLM-100347,PAT-1016,Northgate Medical Center,MedicareAdv,Orthopedics,J06.9,2026-09-22,89.84,89.84,paid
+CLM-100348,PAT-1174,Lakeside Clinic,Cigna,Primary Care,R07.9,2026-05-03,2503.20,0.00,denied
+CLM-100349,PAT-1082,Summit Orthopedics,MedicareAdv,Primary Care,I10,2026-06-07,1811.85,1811.85,paid
+CLM-100350,PAT-1141,Cascade Imaging Center,BlueCross,Imaging,Z00.00,2026-02-20,1574.90,1574.90,paid
+CLM-100351,PAT-1075,Elm Street Family Practice,UnitedHealthcare,Imaging,Z00.00,2026-08-21,76.05,0.00,denied
+CLM-100352,PAT-1101,Lakeside Clinic,Cigna,Urgent Care,J45.909,2026-06-08,554.67,554.67,paid
+CLM-100353,PAT-1158,Lakeside Clinic,Aetna,Cardiology,I10,2026-08-03,1593.32,1593.32,paid
+CLM-100354,PAT-1114,Elm Street Family Practice,Aetna,Imaging,E11.9,2026-03-13,2049.24,0.00,denied
+CLM-100355,PAT-1135,Elm Street Family Practice,BlueCross,Imaging,J06.9,2026-04-02,2140.11,2140.11,paid
+CLM-100356,PAT-1028,Elm Street Family Practice,BlueCross,Urgent Care,J45.909,2026-03-10,3831.27,0.00,pending
+CLM-100357,PAT-1075,Summit Orthopedics,Aetna,Orthopedics,J45.909,2026-10-06,538.69,538.69,paid
+CLM-100358,PAT-1038,Elm Street Family Practice,BlueCross,Orthopedics,M54.5,2026-03-11,1943.93,0.00,denied
+CLM-100359,PAT-1147,Northgate Medical Center,Cigna,Urgent Care,E11.9,2026-05-05,3244.70,3244.70,paid
+CLM-100360,PAT-1126,Elm Street Family Practice,UnitedHealthcare,Primary Care,R07.9,2026-09-17,2464.27,2464.27,paid
+CLM-100361,PAT-1074,Elm Street Family Practice,BlueCross,Cardiology,R07.9,2026-05-03,2735.63,2735.63,paid
+CLM-100362,PAT-1136,Riverside General Hospital,Aetna,Orthopedics,R07.9,2026-07-19,808.63,808.63,paid
+CLM-100363,PAT-1013,Northgate Medical Center,MedicareAdv,Orthopedics,E11.9,2026-08-24,4047.60,0.00,denied
+CLM-100364,PAT-1131,Lakeside Clinic,BlueCross,Imaging,M54.5,2026-03-12,3848.02,3848.02,paid
+CLM-100365,PAT-1142,Elm Street Family Practice,UnitedHealthcare,Urgent Care,E11.9,2026-09-17,3173.03,3173.03,paid
+CLM-100366,PAT-1204,Northgate Medical Center,MedicareAdv,Pediatrics,Z00.00,2026-09-11,3649.38,3649.38,paid
+CLM-100367,PAT-1008,Elm Street Family Practice,Cigna,Imaging,R07.9,2026-03-02,2158.43,2158.43,paid
+CLM-100368,PAT-1108,Metro Urgent Care,MedicareAdv,Pediatrics,M25.561,2026-03-18,3653.20,3653.20,paid
+CLM-100369,PAT-1012,Harborview Pediatrics,BlueCross,Imaging,M54.5,2026-02-28,3773.10,3773.10,paid
+CLM-100370,PAT-1184,Summit Orthopedics,MedicareAdv,Cardiology,M25.561,2026-06-27,2773.77,2773.77,paid
+CLM-100371,PAT-1182,Riverside General Hospital,BlueCross,Orthopedics,R07.9,2026-01-13,502.25,0.00,denied
+CLM-100372,PAT-1066,Cascade Imaging Center,MedicareAdv,Primary Care,M25.561,2026-06-02,2922.69,2922.69,paid
+CLM-100373,PAT-1163,Cascade Imaging Center,Aetna,Orthopedics,M25.561,2026-11-06,3999.14,0.00,denied
+CLM-100374,PAT-1230,Northgate Medical Center,BlueCross,Orthopedics,R07.9,2026-06-06,2482.33,2482.33,paid
+CLM-100375,PAT-1045,Cascade Imaging Center,UnitedHealthcare,Pediatrics,Z00.00,2026-05-26,2282.41,2282.41,paid
+CLM-100376,PAT-1228,Harborview Pediatrics,MedicareAdv,Pediatrics,J06.9,2026-01-16,3557.48,3557.48,paid
+CLM-100377,PAT-1227,Metro Urgent Care,Aetna,Cardiology,J06.9,2026-10-30,2804.59,2804.59,paid
+CLM-100378,PAT-1084,Northgate Medical Center,Aetna,Imaging,I10,2026-09-21,468.29,468.29,paid
+CLM-100379,PAT-1006,Summit Orthopedics,Cigna,Imaging,J45.909,2026-02-08,3773.67,0.00,pending
+CLM-100380,PAT-1086,Cascade Imaging Center,MedicareAdv,Urgent Care,E11.9,2026-08-07,93.09,0.00,denied
+CLM-100381,PAT-1098,Riverside General Hospital,UnitedHealthcare,Imaging,R07.9,2026-09-19,3102.72,3102.72,paid
+CLM-100382,PAT-1097,Summit Orthopedics,BlueCross,Urgent Care,J45.909,2026-11-26,3852.30,3852.30,paid
+CLM-100383,PAT-1160,Riverside General Hospital,MedicareAdv,Urgent Care,I10,2026-09-11,1170.67,1170.67,paid
+CLM-100384,PAT-1020,Northgate Medical Center,Aetna,Pediatrics,M25.561,2026-07-07,953.94,953.94,paid
+CLM-100385,PAT-1036,Metro Urgent Care,Cigna,Primary Care,M25.561,2026-08-03,2476.95,2476.95,paid
+CLM-100386,PAT-1081,Lakeside Clinic,MedicareAdv,Cardiology,J45.909,2026-01-04,442.46,442.46,paid
+CLM-100387,PAT-1139,Cascade Imaging Center,Cigna,Orthopedics,J06.9,2026-05-28,1362.63,0.00,pending
+CLM-100388,PAT-1062,Elm Street Family Practice,UnitedHealthcare,Orthopedics,E11.9,2026-05-13,758.41,758.41,paid
+CLM-100389,PAT-1014,Metro Urgent Care,Aetna,Imaging,J45.909,2026-01-03,1216.53,0.00,pending
+CLM-100390,PAT-1055,Northgate Medical Center,Aetna,Pediatrics,Z00.00,2026-01-18,692.09,0.00,denied
+CLM-100391,PAT-1006,Lakeside Clinic,Cigna,Primary Care,M54.5,2026-06-01,1546.46,1546.46,paid
+CLM-100392,PAT-1098,Harborview Pediatrics,Cigna,Imaging,J45.909,2026-03-29,2020.70,2020.70,paid
+CLM-100393,PAT-1232,Cascade Imaging Center,Cigna,Cardiology,E11.9,2026-02-05,294.24,294.24,paid
+CLM-100394,PAT-1186,Summit Orthopedics,Cigna,Orthopedics,J45.909,2026-04-06,2446.79,2446.79,paid
+CLM-100395,PAT-1133,Cascade Imaging Center,Cigna,Primary Care,Z00.00,2026-06-18,2493.82,2493.82,paid
+CLM-100396,PAT-1007,Harborview Pediatrics,Cigna,Primary Care,I10,2026-02-06,2246.92,0.00,denied
+CLM-100397,PAT-1143,Summit Orthopedics,MedicareAdv,Primary Care,Z00.00,2026-07-13,2045.42,2045.42,paid
+CLM-100398,PAT-1048,Northgate Medical Center,Cigna,Primary Care,Z00.00,2026-06-25,1713.11,0.00,denied
+CLM-100399,PAT-1032,Summit Orthopedics,Cigna,Cardiology,M25.561,2026-04-26,2932.39,2932.39,paid
+CLM-100400,PAT-1163,Riverside General Hospital,Aetna,Primary Care,M54.5,2026-06-04,528.17,528.17,paid
+CLM-100401,PAT-1138,Elm Street Family Practice,Cigna,Imaging,J45.909,2026-03-21,1754.33,1754.33,paid
+CLM-100402,PAT-1024,Cascade Imaging Center,MedicareAdv,Pediatrics,M54.5,2026-04-09,3791.24,3791.24,paid
+CLM-100403,PAT-1111,Summit Orthopedics,Cigna,Urgent Care,E11.9,2026-06-22,3765.34,0.00,denied
+CLM-100404,PAT-1031,Cascade Imaging Center,UnitedHealthcare,Pediatrics,Z00.00,2026-05-28,1248.89,1248.89,paid
+CLM-100405,PAT-1217,Cascade Imaging Center,Cigna,Primary Care,J06.9,2026-06-15,1761.45,0.00,pending
+CLM-100406,PAT-1130,Northgate Medical Center,Cigna,Cardiology,M54.5,2026-05-03,1265.39,1265.39,paid
+CLM-100407,PAT-1173,Riverside General Hospital,Cigna,Orthopedics,Z00.00,2026-11-25,226.07,0.00,denied
+CLM-100408,PAT-1063,Elm Street Family Practice,Aetna,Urgent Care,J06.9,2026-04-24,3536.63,0.00,denied
+CLM-100409,PAT-1089,Metro Urgent Care,Aetna,Imaging,M25.561,2026-02-01,2441.10,2441.10,paid
+CLM-100410,PAT-1124,Harborview Pediatrics,Cigna,Imaging,M54.5,2026-02-14,1571.68,0.00,denied
+CLM-100411,PAT-1032,Elm Street Family Practice,BlueCross,Primary Care,J06.9,2026-09-03,293.91,293.91,paid
+CLM-100412,PAT-1039,Harborview Pediatrics,BlueCross,Orthopedics,J06.9,2026-07-25,1459.28,1459.28,paid
+CLM-100413,PAT-1130,Summit Orthopedics,MedicareAdv,Orthopedics,M54.5,2026-10-22,3914.34,3914.34,paid
+CLM-100414,PAT-1211,Lakeside Clinic,Aetna,Pediatrics,J45.909,2026-02-27,3108.89,0.00,denied
+CLM-100415,PAT-1116,Riverside General Hospital,Cigna,Orthopedics,J06.9,2026-11-06,2795.48,2795.48,paid
+CLM-100416,PAT-1137,Metro Urgent Care,UnitedHealthcare,Imaging,J45.909,2026-09-04,1344.35,1344.35,paid
+CLM-100417,PAT-1176,Cascade Imaging Center,BlueCross,Primary Care,M54.5,2026-08-11,1382.46,0.00,denied
+CLM-100418,PAT-1016,Metro Urgent Care,Aetna,Cardiology,E11.9,2026-09-25,2140.53,0.00,denied
+CLM-100419,PAT-1159,Metro Urgent Care,BlueCross,Primary Care,J06.9,2026-10-01,3954.86,3954.86,paid
+CLM-100420,PAT-1097,Metro Urgent Care,BlueCross,Primary Care,R07.9,2026-01-09,929.56,0.00,denied
+CLM-100421,PAT-1094,Lakeside Clinic,MedicareAdv,Pediatrics,R07.9,2026-03-29,3788.00,0.00,denied
+CLM-100422,PAT-1119,Lakeside Clinic,Cigna,Pediatrics,R07.9,2026-09-14,1931.78,1931.78,paid
+CLM-100423,PAT-1086,Elm Street Family Practice,BlueCross,Imaging,J45.909,2026-10-09,2034.97,0.00,pending
+CLM-100424,PAT-1014,Northgate Medical Center,Aetna,Pediatrics,J45.909,2026-01-11,3815.25,3815.25,paid
+CLM-100425,PAT-1227,Summit Orthopedics,Aetna,Imaging,M54.5,2026-10-24,1282.73,1282.73,paid
+CLM-100426,PAT-1221,Cascade Imaging Center,Cigna,Cardiology,Z00.00,2026-09-08,3343.68,3343.68,paid
+CLM-100427,PAT-1000,Elm Street Family Practice,MedicareAdv,Imaging,Z00.00,2026-10-14,3478.03,0.00,denied
+CLM-100428,PAT-1089,Summit Orthopedics,BlueCross,Pediatrics,M25.561,2026-10-07,3591.90,3591.90,paid
+CLM-100429,PAT-1159,Northgate Medical Center,BlueCross,Pediatrics,M25.561,2026-04-13,409.23,409.23,paid
+CLM-100430,PAT-1100,Northgate Medical Center,Aetna,Primary Care,J45.909,2026-05-23,3452.90,0.00,denied
+CLM-100431,PAT-1160,Northgate Medical Center,BlueCross,Urgent Care,Z00.00,2026-11-03,2506.10,2506.10,paid
+CLM-100432,PAT-1223,Summit Orthopedics,UnitedHealthcare,Pediatrics,R07.9,2026-11-23,4174.53,0.00,pending
+CLM-100433,PAT-1016,Riverside General Hospital,Aetna,Urgent Care,M54.5,2026-11-26,4192.39,4192.39,paid
+CLM-100434,PAT-1218,Elm Street Family Practice,Cigna,Imaging,Z00.00,2026-05-28,2468.28,2468.28,paid
+CLM-100435,PAT-1148,Metro Urgent Care,UnitedHealthcare,Pediatrics,Z00.00,2026-05-06,1780.20,1780.20,paid
+CLM-100436,PAT-1105,Riverside General Hospital,UnitedHealthcare,Cardiology,E11.9,2026-03-13,1752.59,1752.59,paid
+CLM-100437,PAT-1008,Cascade Imaging Center,Cigna,Urgent Care,M25.561,2026-02-19,3678.27,3678.27,paid
+CLM-100438,PAT-1011,Northgate Medical Center,MedicareAdv,Imaging,R07.9,2026-11-05,539.97,539.97,paid
+CLM-100439,PAT-1126,Cascade Imaging Center,MedicareAdv,Primary Care,M25.561,2026-03-01,3857.06,3857.06,paid
+CLM-100440,PAT-1169,Riverside General Hospital,MedicareAdv,Urgent Care,I10,2026-01-21,196.17,0.00,denied
+CLM-100441,PAT-1126,Lakeside Clinic,Aetna,Urgent Care,J06.9,2026-11-16,420.76,420.76,paid
+CLM-100442,PAT-1118,Summit Orthopedics,MedicareAdv,Imaging,I10,2026-08-09,2689.77,2689.77,paid
+CLM-100443,PAT-1090,Harborview Pediatrics,Aetna,Cardiology,E11.9,2026-08-25,3701.37,3701.37,paid
+CLM-100444,PAT-1022,Riverside General Hospital,UnitedHealthcare,Urgent Care,M25.561,2026-09-10,2355.02,0.00,denied
+CLM-100445,PAT-1110,Riverside General Hospital,MedicareAdv,Imaging,I10,2026-09-10,4090.66,0.00,denied
+CLM-100446,PAT-1033,Metro Urgent Care,BlueCross,Urgent Care,R07.9,2026-11-28,1766.57,1766.57,paid
+CLM-100447,PAT-1095,Lakeside Clinic,Cigna,Cardiology,M25.561,2026-09-11,217.04,217.04,paid
+CLM-100448,PAT-1130,Riverside General Hospital,Aetna,Imaging,J06.9,2026-10-04,2791.63,2791.63,paid
+CLM-100449,PAT-1154,Lakeside Clinic,Cigna,Imaging,M25.561,2026-05-02,2435.46,0.00,pending
+CLM-100450,PAT-1154,Metro Urgent Care,MedicareAdv,Urgent Care,I10,2026-07-19,1151.85,1151.85,paid
+CLM-100451,PAT-1010,Harborview Pediatrics,Cigna,Orthopedics,I10,2026-03-22,47.97,47.97,paid
+CLM-100452,PAT-1179,Northgate Medical Center,UnitedHealthcare,Orthopedics,M54.5,2026-10-15,1612.51,1612.51,paid
+CLM-100453,PAT-1048,Harborview Pediatrics,MedicareAdv,Cardiology,J06.9,2026-02-16,1389.98,1389.98,paid
+CLM-100454,PAT-1166,Riverside General Hospital,UnitedHealthcare,Urgent Care,I10,2026-11-30,3554.09,0.00,denied
+CLM-100455,PAT-1218,Cascade Imaging Center,UnitedHealthcare,Pediatrics,M54.5,2026-06-11,3270.28,3270.28,paid
+CLM-100456,PAT-1021,Elm Street Family Practice,BlueCross,Cardiology,J45.909,2026-09-04,2093.37,2093.37,paid
+CLM-100457,PAT-1206,Elm Street Family Practice,MedicareAdv,Primary Care,J06.9,2026-10-04,1283.47,0.00,pending
+CLM-100458,PAT-1222,Summit Orthopedics,Aetna,Pediatrics,M25.561,2026-04-19,1787.97,1787.97,paid
+CLM-100459,PAT-1184,Elm Street Family Practice,Aetna,Urgent Care,Z00.00,2026-03-20,1091.51,0.00,pending
+CLM-100460,PAT-1217,Metro Urgent Care,UnitedHealthcare,Orthopedics,J06.9,2026-03-17,2359.72,2359.72,paid
+CLM-100461,PAT-1063,Metro Urgent Care,BlueCross,Imaging,E11.9,2026-04-20,3880.98,0.00,denied
+CLM-100462,PAT-1173,Summit Orthopedics,UnitedHealthcare,Imaging,Z00.00,2026-05-31,2423.42,2423.42,paid
+CLM-100463,PAT-1040,Northgate Medical Center,Aetna,Orthopedics,M54.5,2026-07-08,4080.52,4080.52,paid
+CLM-100464,PAT-1071,Harborview Pediatrics,Aetna,Cardiology,J06.9,2026-11-30,3589.88,3589.88,paid
+CLM-100465,PAT-1028,Northgate Medical Center,Aetna,Imaging,M54.5,2026-08-01,507.02,507.02,paid
+CLM-100466,PAT-1208,Northgate Medical Center,UnitedHealthcare,Urgent Care,M25.561,2026-03-20,1538.55,1538.55,paid
+CLM-100467,PAT-1235,Northgate Medical Center,MedicareAdv,Orthopedics,I10,2026-10-10,3121.97,3121.97,paid
+CLM-100468,PAT-1172,Harborview Pediatrics,UnitedHealthcare,Pediatrics,M25.561,2026-07-25,3423.30,0.00,pending
+CLM-100469,PAT-1151,Lakeside Clinic,BlueCross,Imaging,I10,2026-03-18,1213.17,1213.17,paid
+CLM-100470,PAT-1093,Northgate Medical Center,UnitedHealthcare,Orthopedics,J06.9,2026-07-12,1456.27,1456.27,paid
+CLM-100471,PAT-1034,Cascade Imaging Center,UnitedHealthcare,Cardiology,M25.561,2026-07-04,2257.97,2257.97,paid
+CLM-100472,PAT-1000,Lakeside Clinic,MedicareAdv,Imaging,Z00.00,2026-08-27,3999.03,3999.03,paid
+CLM-100473,PAT-1053,Cascade Imaging Center,Aetna,Cardiology,J06.9,2026-08-31,1348.56,0.00,denied
+CLM-100474,PAT-1052,Northgate Medical Center,UnitedHealthcare,Cardiology,R07.9,2026-11-27,3196.16,3196.16,paid
+CLM-100475,PAT-1200,Metro Urgent Care,Cigna,Orthopedics,Z00.00,2026-09-23,905.09,905.09,paid
+CLM-100476,PAT-1153,Riverside General Hospital,BlueCross,Orthopedics,M54.5,2026-09-13,3191.19,3191.19,paid
+CLM-100477,PAT-1100,Elm Street Family Practice,MedicareAdv,Imaging,Z00.00,2026-01-04,3352.86,3352.86,paid
+CLM-100478,PAT-1009,Northgate Medical Center,MedicareAdv,Primary Care,M54.5,2026-07-26,1845.37,0.00,denied
+CLM-100479,PAT-1172,Riverside General Hospital,Aetna,Cardiology,M54.5,2026-01-17,2492.19,0.00,pending
+CLM-100480,PAT-1093,Riverside General Hospital,BlueCross,Cardiology,E11.9,2026-01-21,3688.74,3688.74,paid
+CLM-100481,PAT-1151,Northgate Medical Center,MedicareAdv,Urgent Care,Z00.00,2026-10-26,50.36,50.36,paid
+CLM-100482,PAT-1180,Riverside General Hospital,UnitedHealthcare,Cardiology,M25.561,2026-11-25,648.17,648.17,paid
+CLM-100483,PAT-1170,Cascade Imaging Center,Aetna,Urgent Care,M25.561,2026-06-23,3019.53,3019.53,paid
+CLM-100484,PAT-1044,Lakeside Clinic,BlueCross,Cardiology,J06.9,2026-06-09,3243.55,3243.55,paid
+CLM-100485,PAT-1125,Riverside General Hospital,Aetna,Pediatrics,J06.9,2026-07-19,3995.28,0.00,pending
+CLM-100486,PAT-1048,Lakeside Clinic,MedicareAdv,Urgent Care,J45.909,2026-03-07,4043.06,0.00,denied
+CLM-100487,PAT-1170,Riverside General Hospital,BlueCross,Urgent Care,E11.9,2026-06-08,1668.53,0.00,denied
+CLM-100488,PAT-1087,Elm Street Family Practice,BlueCross,Orthopedics,Z00.00,2026-02-11,2881.78,2881.78,paid
+CLM-100489,PAT-1117,Summit Orthopedics,Cigna,Primary Care,M25.561,2026-04-16,981.94,0.00,pending
+CLM-100490,PAT-1136,Metro Urgent Care,BlueCross,Urgent Care,R07.9,2026-02-21,2039.67,2039.67,paid
+CLM-100491,PAT-1057,Northgate Medical Center,MedicareAdv,Imaging,J06.9,2026-09-27,2683.55,2683.55,paid
+CLM-100492,PAT-1095,Elm Street Family Practice,UnitedHealthcare,Imaging,E11.9,2026-02-17,3370.50,0.00,pending
+CLM-100493,PAT-1133,Lakeside Clinic,BlueCross,Urgent Care,R07.9,2026-02-25,1638.23,1638.23,paid
+CLM-100494,PAT-1220,Lakeside Clinic,Cigna,Urgent Care,E11.9,2026-05-16,2243.62,2243.62,paid
+CLM-100495,PAT-1082,Riverside General Hospital,Cigna,Urgent Care,M54.5,2026-07-06,3224.23,0.00,denied
+CLM-100496,PAT-1228,Lakeside Clinic,Aetna,Primary Care,Z00.00,2026-06-04,2297.90,2297.90,paid
+CLM-100497,PAT-1055,Riverside General Hospital,BlueCross,Pediatrics,J45.909,2026-06-16,984.47,0.00,pending
+CLM-100498,PAT-1151,Lakeside Clinic,UnitedHealthcare,Cardiology,M25.561,2026-09-14,1616.66,1616.66,paid
+CLM-100499,PAT-1160,Elm Street Family Practice,UnitedHealthcare,Primary Care,J06.9,2026-05-01,188.88,188.88,paid
+CLM-100500,PAT-1215,Harborview Pediatrics,MedicareAdv,Cardiology,I10,2026-03-12,1113.90,0.00,denied
+CLM-100501,PAT-1240,Summit Orthopedics,BlueCross,Urgent Care,E11.9,2026-08-24,522.25,522.25,paid
+CLM-100502,PAT-1080,Summit Orthopedics,MedicareAdv,Pediatrics,Z00.00,2026-11-14,1015.06,1015.06,paid
+CLM-100503,PAT-1203,Lakeside Clinic,MedicareAdv,Urgent Care,J45.909,2026-08-06,2449.87,0.00,pending
+CLM-100504,PAT-1060,Summit Orthopedics,Cigna,Urgent Care,J06.9,2026-08-16,2886.35,2886.35,paid
+CLM-100505,PAT-1031,Summit Orthopedics,UnitedHealthcare,Orthopedics,J45.909,2026-06-28,1681.74,0.00,denied
+CLM-100506,PAT-1129,Riverside General Hospital,Cigna,Imaging,J45.909,2026-05-28,120.42,0.00,denied
+CLM-100507,PAT-1097,Harborview Pediatrics,Cigna,Pediatrics,J45.909,2026-08-02,4197.36,0.00,pending
+CLM-100508,PAT-1036,Lakeside Clinic,UnitedHealthcare,Primary Care,M25.561,2026-07-27,2417.31,2417.31,paid
+CLM-100509,PAT-1109,Northgate Medical Center,BlueCross,Cardiology,J06.9,2026-06-07,1563.79,0.00,denied
+CLM-100510,PAT-1067,Riverside General Hospital,MedicareAdv,Primary Care,J06.9,2026-03-03,2577.97,0.00,denied
+CLM-100511,PAT-1064,Northgate Medical Center,MedicareAdv,Primary Care,I10,2026-03-19,931.39,931.39,paid
+CLM-100512,PAT-1058,Lakeside Clinic,UnitedHealthcare,Orthopedics,J06.9,2026-10-21,3136.53,3136.53,paid
+CLM-100513,PAT-1085,Summit Orthopedics,MedicareAdv,Urgent Care,J45.909,2026-03-05,3482.25,3482.25,paid
+CLM-100514,PAT-1127,Northgate Medical Center,Cigna,Pediatrics,J45.909,2026-05-08,1729.26,1729.26,paid
+CLM-100515,PAT-1181,Elm Street Family Practice,MedicareAdv,Urgent Care,M54.5,2026-01-13,2458.45,2458.45,paid
+CLM-100516,PAT-1135,Summit Orthopedics,UnitedHealthcare,Urgent Care,M25.561,2026-02-11,3890.09,0.00,denied
+CLM-100517,PAT-1024,Riverside General Hospital,BlueCross,Primary Care,Z00.00,2026-01-13,3487.21,0.00,denied
+CLM-100518,PAT-1053,Harborview Pediatrics,UnitedHealthcare,Pediatrics,J45.909,2026-05-31,860.94,0.00,pending
+CLM-100519,PAT-1124,Northgate Medical Center,UnitedHealthcare,Primary Care,M54.5,2026-03-23,977.30,977.30,paid
+CLM-100520,PAT-1222,Elm Street Family Practice,Aetna,Primary Care,I10,2026-03-02,1211.44,1211.44,paid
+CLM-100521,PAT-1204,Elm Street Family Practice,Aetna,Orthopedics,R07.9,2026-03-24,2875.67,2875.67,paid
+CLM-100522,PAT-1227,Harborview Pediatrics,UnitedHealthcare,Urgent Care,J06.9,2026-02-28,2358.65,2358.65,paid
+CLM-100523,PAT-1204,Metro Urgent Care,UnitedHealthcare,Pediatrics,I10,2026-11-11,1703.54,0.00,pending
+CLM-100524,PAT-1130,Lakeside Clinic,UnitedHealthcare,Orthopedics,Z00.00,2026-07-18,4164.36,4164.36,paid
+CLM-100525,PAT-1087,Riverside General Hospital,Aetna,Primary Care,J06.9,2026-05-17,3755.14,3755.14,paid
+CLM-100526,PAT-1055,Riverside General Hospital,MedicareAdv,Cardiology,J06.9,2026-07-19,970.65,970.65,paid
+CLM-100527,PAT-1067,Northgate Medical Center,Aetna,Orthopedics,I10,2026-07-12,841.10,841.10,paid
+CLM-100528,PAT-1047,Metro Urgent Care,MedicareAdv,Pediatrics,M54.5,2026-02-03,178.78,178.78,paid
+CLM-100529,PAT-1105,Elm Street Family Practice,MedicareAdv,Cardiology,E11.9,2026-07-22,3707.86,0.00,denied
+CLM-100530,PAT-1187,Cascade Imaging Center,UnitedHealthcare,Pediatrics,Z00.00,2026-03-29,3948.43,3948.43,paid
+CLM-100531,PAT-1009,Harborview Pediatrics,BlueCross,Orthopedics,J45.909,2026-11-05,1706.81,0.00,pending
+CLM-100532,PAT-1002,Lakeside Clinic,Cigna,Cardiology,R07.9,2026-02-04,463.49,463.49,paid
+CLM-100533,PAT-1174,Harborview Pediatrics,UnitedHealthcare,Imaging,J45.909,2026-10-29,1373.48,1373.48,paid
+CLM-100534,PAT-1054,Summit Orthopedics,MedicareAdv,Pediatrics,R07.9,2026-09-06,2894.41,0.00,pending
+CLM-100535,PAT-1221,Northgate Medical Center,Aetna,Imaging,M25.561,2026-08-09,402.58,402.58,paid
+CLM-100536,PAT-1221,Riverside General Hospital,MedicareAdv,Urgent Care,J45.909,2026-08-22,700.53,0.00,pending
+CLM-100537,PAT-1123,Summit Orthopedics,BlueCross,Urgent Care,R07.9,2026-06-21,2687.29,0.00,denied
+CLM-100538,PAT-1010,Harborview Pediatrics,Cigna,Pediatrics,I10,2026-11-21,2603.19,2603.19,paid
+CLM-100539,PAT-1051,Lakeside Clinic,Aetna,Pediatrics,M25.561,2026-05-23,914.60,914.60,paid
+CLM-100540,PAT-1019,Metro Urgent Care,BlueCross,Pediatrics,J06.9,2026-08-25,4122.31,4122.31,paid
+CLM-100541,PAT-1156,Metro Urgent Care,Cigna,Primary Care,M25.561,2026-11-18,618.01,618.01,paid
+CLM-100542,PAT-1216,Metro Urgent Care,Cigna,Primary Care,J06.9,2026-08-22,2095.24,2095.24,paid
+CLM-100543,PAT-1074,Riverside General Hospital,BlueCross,Primary Care,M25.561,2026-05-05,482.21,482.21,paid
+CLM-100544,PAT-1067,Harborview Pediatrics,UnitedHealthcare,Primary Care,E11.9,2026-08-29,2677.92,0.00,denied
+CLM-100545,PAT-1205,Lakeside Clinic,UnitedHealthcare,Cardiology,Z00.00,2026-10-06,1060.84,1060.84,paid
+CLM-100546,PAT-1209,Cascade Imaging Center,BlueCross,Primary Care,M25.561,2026-03-04,1721.00,0.00,denied
+CLM-100547,PAT-1059,Riverside General Hospital,UnitedHealthcare,Imaging,E11.9,2026-09-19,1636.50,1636.50,paid
+CLM-100548,PAT-1063,Northgate Medical Center,BlueCross,Primary Care,E11.9,2026-09-20,539.11,539.11,paid
+CLM-100549,PAT-1084,Northgate Medical Center,MedicareAdv,Orthopedics,Z00.00,2026-06-08,317.64,317.64,paid
+CLM-100550,PAT-1165,Elm Street Family Practice,Aetna,Imaging,I10,2026-01-02,814.12,814.12,paid
+CLM-100551,PAT-1150,Northgate Medical Center,Aetna,Urgent Care,M25.561,2026-05-21,333.57,0.00,denied
+CLM-100552,PAT-1032,Northgate Medical Center,Cigna,Orthopedics,I10,2026-09-07,2741.71,0.00,denied
+CLM-100553,PAT-1110,Cascade Imaging Center,BlueCross,Orthopedics,J45.909,2026-01-13,1365.06,1365.06,paid
+CLM-100554,PAT-1144,Lakeside Clinic,Cigna,Pediatrics,E11.9,2026-11-28,928.29,928.29,paid
+CLM-100555,PAT-1194,Lakeside Clinic,MedicareAdv,Primary Care,R07.9,2026-04-29,3134.25,3134.25,paid
+CLM-100556,PAT-1039,Cascade Imaging Center,MedicareAdv,Imaging,Z00.00,2026-11-24,918.75,918.75,paid
+CLM-100557,PAT-1120,Riverside General Hospital,Aetna,Urgent Care,E11.9,2026-05-02,593.12,0.00,denied
+CLM-100558,PAT-1162,Elm Street Family Practice,MedicareAdv,Pediatrics,E11.9,2026-06-17,2750.12,2750.12,paid
+CLM-100559,PAT-1054,Elm Street Family Practice,UnitedHealthcare,Cardiology,R07.9,2026-10-04,1709.88,1709.88,paid
+CLM-100560,PAT-1211,Cascade Imaging Center,BlueCross,Pediatrics,Z00.00,2026-01-11,2899.08,0.00,denied
+CLM-100561,PAT-1239,Riverside General Hospital,Cigna,Imaging,J45.909,2026-07-19,687.96,687.96,paid
+CLM-100562,PAT-1224,Northgate Medical Center,Aetna,Primary Care,E11.9,2026-11-01,3768.63,3768.63,paid
+CLM-100563,PAT-1150,Northgate Medical Center,UnitedHealthcare,Imaging,R07.9,2026-02-17,606.61,606.61,paid
+CLM-100564,PAT-1148,Cascade Imaging Center,Cigna,Primary Care,J45.909,2026-06-30,1707.18,1707.18,paid
+CLM-100565,PAT-1208,Harborview Pediatrics,Cigna,Primary Care,Z00.00,2026-07-22,3716.69,0.00,denied
+CLM-100566,PAT-1218,Riverside General Hospital,MedicareAdv,Cardiology,J45.909,2026-11-06,188.05,0.00,denied
+CLM-100567,PAT-1214,Cascade Imaging Center,UnitedHealthcare,Urgent Care,J45.909,2026-11-14,1348.34,1348.34,paid
+CLM-100568,PAT-1030,Metro Urgent Care,MedicareAdv,Urgent Care,J45.909,2026-01-17,568.58,568.58,paid
+CLM-100569,PAT-1229,Harborview Pediatrics,Cigna,Orthopedics,M25.561,2026-10-15,3987.84,3987.84,paid
+CLM-100570,PAT-1166,Metro Urgent Care,BlueCross,Primary Care,J06.9,2026-05-17,2155.90,2155.90,paid
+CLM-100571,PAT-1178,Northgate Medical Center,Aetna,Imaging,M54.5,2026-05-01,1967.63,0.00,denied
+CLM-100572,PAT-1026,Lakeside Clinic,MedicareAdv,Pediatrics,R07.9,2026-03-29,3268.86,3268.86,paid
+CLM-100573,PAT-1032,Riverside General Hospital,Aetna,Urgent Care,M25.561,2026-10-04,3418.22,3418.22,paid
+CLM-100574,PAT-1036,Lakeside Clinic,UnitedHealthcare,Cardiology,R07.9,2026-02-23,1945.06,0.00,denied
+CLM-100575,PAT-1158,Northgate Medical Center,Aetna,Imaging,J06.9,2026-08-26,2126.76,2126.76,paid
+CLM-100576,PAT-1004,Harborview Pediatrics,MedicareAdv,Urgent Care,I10,2026-05-09,4097.59,4097.59,paid
+CLM-100577,PAT-1013,Lakeside Clinic,MedicareAdv,Primary Care,R07.9,2026-07-13,2028.72,2028.72,paid
+CLM-100578,PAT-1174,Lakeside Clinic,UnitedHealthcare,Pediatrics,E11.9,2026-03-28,839.88,0.00,denied
+CLM-100579,PAT-1133,Lakeside Clinic,BlueCross,Urgent Care,M54.5,2026-02-16,2529.63,2529.63,paid
+CLM-100580,PAT-1005,Northgate Medical Center,BlueCross,Imaging,R07.9,2026-07-23,3267.44,0.00,denied
+CLM-100581,PAT-1145,Harborview Pediatrics,UnitedHealthcare,Imaging,M54.5,2026-02-21,3770.32,3770.32,paid
+CLM-100582,PAT-1028,Riverside General Hospital,MedicareAdv,Cardiology,M54.5,2026-04-01,2335.47,0.00,pending
+CLM-100583,PAT-1188,Northgate Medical Center,BlueCross,Primary Care,J45.909,2026-03-15,3152.36,3152.36,paid
+CLM-100584,PAT-1097,Cascade Imaging Center,MedicareAdv,Orthopedics,M54.5,2026-11-09,1185.70,0.00,pending
+CLM-100585,PAT-1086,Northgate Medical Center,MedicareAdv,Pediatrics,J45.909,2026-10-11,3596.38,3596.38,paid
+CLM-100586,PAT-1108,Metro Urgent Care,MedicareAdv,Primary Care,M54.5,2026-11-07,3742.45,3742.45,paid
+CLM-100587,PAT-1121,Cascade Imaging Center,Cigna,Urgent Care,M54.5,2026-02-12,1316.66,0.00,denied
+CLM-100588,PAT-1104,Harborview Pediatrics,BlueCross,Cardiology,M25.561,2026-01-12,1786.87,0.00,denied
+CLM-100589,PAT-1011,Elm Street Family Practice,BlueCross,Urgent Care,R07.9,2026-09-18,935.53,935.53,paid
+CLM-100590,PAT-1203,Harborview Pediatrics,MedicareAdv,Imaging,R07.9,2026-02-28,4187.05,4187.05,paid
+CLM-100591,PAT-1094,Summit Orthopedics,UnitedHealthcare,Primary Care,I10,2026-07-17,2081.83,2081.83,paid
+CLM-100592,PAT-1201,Elm Street Family Practice,UnitedHealthcare,Pediatrics,I10,2026-08-02,1332.51,1332.51,paid
+CLM-100593,PAT-1112,Summit Orthopedics,MedicareAdv,Urgent Care,M54.5,2026-08-10,2241.07,2241.07,paid
+CLM-100594,PAT-1180,Summit Orthopedics,Aetna,Urgent Care,M54.5,2026-09-17,3654.98,0.00,pending
+CLM-100595,PAT-1064,Summit Orthopedics,Aetna,Pediatrics,J06.9,2026-07-08,842.14,0.00,pending
+CLM-100596,PAT-1188,Metro Urgent Care,Aetna,Pediatrics,E11.9,2026-02-20,1503.58,1503.58,paid
+CLM-100597,PAT-1190,Summit Orthopedics,BlueCross,Pediatrics,M25.561,2026-06-20,3560.03,0.00,pending
+CLM-100598,PAT-1177,Harborview Pediatrics,Aetna,Urgent Care,J06.9,2026-04-25,833.50,833.50,paid
+CLM-100599,PAT-1188,Northgate Medical Center,BlueCross,Imaging,R07.9,2026-05-25,497.42,0.00,pending
